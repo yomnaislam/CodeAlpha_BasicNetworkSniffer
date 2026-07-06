@@ -19,13 +19,19 @@ The Basic Network Sniffer captures live network packets using Python and the Sca
 ***Project Structure:***
 
 CodeAlpha_BasicNetworkSniffer/
+
 │── sniffer.py
+
 │── packets.log
+
 │── requirements.txt
+
 │── README.md
+
 │── screenshots/
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ***Using the Program:***
+
 1. ```bash
 python sniffer.py```
 2. Run a few websites to capture data.
