@@ -2,6 +2,7 @@
 
 
 Task 1 of CodeAlpha Cybersecurity Internship
+
 This project was developed as part of the **CodeAlpha Cyber Security Internship**.
 The Basic Network Sniffer captures live network packets using Python and the Scapy library. It displays useful information about each packet, including the source and destination IP addresses, protocol type, port numbers, packet length, and timestamp.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
