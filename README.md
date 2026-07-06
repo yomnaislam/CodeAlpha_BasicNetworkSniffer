@@ -17,6 +17,7 @@ The Basic Network Sniffer captures live network packets using Python and the Sca
 - Display protocol statistics when the program exits.
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 ***Project Structure:***
+
 CodeAlpha_BasicNetworkSniffer/
 │── sniffer.py
 │── packets.log
